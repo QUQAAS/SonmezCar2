@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    TargetFramework, ProjectReference'lar (AssettoServer) ve publish ayarlari
+    AssettoServer/Plugins/Directory.Build.props dosyasindan gelir.
+    Bu yuzden GitHub Actions bu klasoru AssettoServer kaynaginin Plugins/ icine kopyalayip derler.
+  -->
+</Project>
